@@ -128,5 +128,20 @@
     </None>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\0. The Fool.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Card 1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Card 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Card 3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Back.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>
